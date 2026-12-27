@@ -1,0 +1,22 @@
+שאלות הבנה
+
+1.
+r.work(2) מתקמפל
+r.togglePower() מתקמפל
+c.press() מתקמפל
+c.rotate(2) לא מתקמפל, ל-Control אין rotate
+r = new CleaningRobot("R2", 5) מתקמפל
+c = new Button("Power") מתקמפל
+
+2. א' מתקמפל כי בממשק יש פעולה אחת. ב' לא, כי יש שתי פעולות ו-Lambda מתאימה רק לאחת. במקום זה משתמשים במחלקה אנונימית.
+
+3. הפלט:
+R1 ON
+R1 delivered 2 package(s)
+R1 delivered 4 package(s)
+R1 OFF
+R1 is OFF
+R1: 6 packages
+המאזין הראשון הוחלף בשני ולא מופעל יותר.
+
+4. יורש מ-Robot ומממש work, getCompletedTasks ו-printStatus. לא צריך לשנות כלום בשאר, כי הם לא יודעים איזה סוג רובוט זה.
